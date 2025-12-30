@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoldenAge Compass | Senior Wellness & Lifestyle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="globals.css">
+    <style>
+        :root {
+            --primary-blue: #1a4d7a;
+            --gold: #d4af37;
+            --teal: #2d8a8c;
+            --light-gray: #f5f6fa;
+        }
+        body { font-family: 'Lato', sans-serif; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, var(--primary-blue) 60%, white 60%); }
+        .high-contrast { filter: contrast(1.5) grayscale(1); background: white !important; color: black !important; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-[#1a4d7a] rounded-full flex items-center justify-center text-white font-bold">G</div>
+                <span class="text-2xl font-bold text-[#1a4d7a]">GoldenAge <span class="text-[#d4af37]">Compass</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold">
+                <a href="index.html" class="text-[#1a4d7a] hover:text-[#d4af37]">Home</a>
+                <a href="about.html" class="hover:text-[#d4af37]">About</a>
+                <a href="contact.html" class="hover:text-[#d4af37]">Contact</a>
+                <button id="contrastToggle" class="bg-gray-200 px-3 py-1 rounded text-xs">HIGH CONTRAST</button>
+                <a href="signin.html" class="bg-[#1a4d7a] text-white px-6 py-2 rounded-full hover:bg-[#0f2942] transition">Sign In</a>
+            </div>
+            <button class="md:hidden text-2xl">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient min-h-[600px] flex items-center relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center w-full">
+            <div class="text-white animate-fade-in">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">Empowering Your <br><span class="text-[#d4af37]">Golden Years</span></h1>
+                <p class="text-xl mb-8 opacity-90">Expert guidance on health, technology, and lifestyle for seniors who want to thrive.</p>
+                <div class="flex space-x-4">
+                    <a href="#topics" class="bg-[#d4af37] text-[#0f2942] px-8 py-4 rounded-lg font-bold hover:scale-105 transition">Explore Topics</a>
+                    <a href="about.html" class="border-2 border-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-[#1a4d7a] transition">Learn More</a>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <img src="https://img.freepik.com/free-photo/adorable-senior-couple-having-picnic-outdoors_23-2149109378.jpg?semt=ais_se_enriched&w=740&q=80" alt="Seniors enjoying life" class="rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Topics Grid -->
+    <section id="topics" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-[#1a4d7a] mb-4">Our Core Focus Areas</h2>
+            <div class="w-24 h-1 bg-[#d4af37] mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Topic 1: Supplements -->
+            <a href="supplements.html" class="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('https://www.uhc.com/content/dam/uhcdotcom/foundation/blog/benefit-activation/blog-5-health-boosting-supplements-for-older-adults-1200x800.jpg')"></div>
+                <div class="p-8">
+                    <span class="text-[#2d8a8c] font-bold text-sm uppercase tracking-widest">Health & Wellness</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4 group-hover:text-[#1a4d7a]">Best Supplements for Seniors</h3>
+                    <p class="text-gray-600">Navigate the world of vitamins and minerals to boost your energy and immunity.</p>
+                </div>
+            </a>
+            <!-- Topic 2: Insurance -->
+            <a href="insurance.html" class="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/knowledge-center/images/about-life-insurance/comprehensive-guide-on-how-can-you-avoid-term-insurance-policy-lapse.jpg')"></div>
+                <div class="p-8">
+                    <span class="text-[#2d8a8c] font-bold text-sm uppercase tracking-widest">Financial Planning</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4 group-hover:text-[#1a4d7a]">Life Insurance Guide</h3>
+                    <p class="text-gray-600">Secure your family's future with the right policies tailored for those over 50.</p>
+                </div>
+            </a>
+            <!-- Topic 3: Tablets -->
+            <a href="tablets.html" class="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                <div class="h-48 bg-cover bg-center" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiz8vOj2aRXDrAPtokTTrm-TsxFf7xW9I6aw&s')"></div>
+                <div class="p-8">
+                    <span class="text-[#2d8a8c] font-bold text-sm uppercase tracking-widest">Technology</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4 group-hover:text-[#1a4d7a]">Best Tablets for Seniors</h3>
+                    <p class="text-gray-600">Stay connected with user-friendly devices that make technology accessible.</p>
+                </div>
+            </a>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 mt-8">
+            <!-- Topic 4: Walking -->
+            <a href="walking.html" class="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                <div class="h-64 bg-cover bg-center" style="background-image: url('https://agelessworkout.com/wp-content/uploads/2025/02/Walking-is-the-best-medicine-after-50-SOcial-connections-1024x576.jpg')"></div>
+                <div class="p-8">
+                    <span class="text-[#2d8a8c] font-bold text-sm uppercase tracking-widest">Fitness</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4 group-hover:text-[#1a4d7a]">Walking Benefits After 50</h3>
+                    <p class="text-gray-600">Discover how a simple daily walk can transform your heart health and mobility.</p>
+                </div>
+            </a>
+            <!-- Topic 5: Photography -->
+            <a href="photography.html" class="group bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 reveal">
+                <div class="h-64 bg-cover bg-center" style="background-image: url('https://media.istockphoto.com/id/1289012531/photo/a-keen-gray-haired-man-photographs-flowers-in-the-garden-hobby-grandfather-on-summer-vacation.jpg?s=612x612&w=0&k=20&c=3r9URGokBX_Kd0ukHwROK153x-jxLajFgxsqoHfCNso=')"></div>
+                <div class="p-8">
+                    <span class="text-[#2d8a8c] font-bold text-sm uppercase tracking-widest">Hobbies</span>
+                    <h3 class="text-2xl font-bold mt-2 mb-4 group-hover:text-[#1a4d7a]">Photography as a Hobby</h3>
+                    <p class="text-gray-600">Capture the beauty around you and express your creativity through the lens.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f2942] text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12">
+            <div>
+                <h4 class="text-2xl font-bold mb-6">GoldenAge <span class="text-[#d4af37]">Compass</span></h4>
+                <p class="opacity-70">Your trusted partner in navigating the lifestyle and wellness of your senior years.</p>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Quick Links</h5>
+                <ul class="space-y-4 opacity-70">
+                    <li><a href="about.html" class="hover:text-[#d4af37]">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-[#d4af37]">Contact</a></li>
+                    <li><a href="terms.html" class="hover:text-[#d4af37]">Terms of Service</a></li>
+                    <li><a href="privacy.html" class="hover:text-[#d4af37]">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Topics</h5>
+                <ul class="space-y-4 opacity-70">
+                    <li><a href="supplements.html" class="hover:text-[#d4af37]">Health Supplements</a></li>
+                    <li><a href="insurance.html" class="hover:text-[#d4af37]">Life Insurance</a></li>
+                    <li><a href="tablets.html" class="hover:text-[#d4af37]">Technology</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6">Newsletter</h5>
+                <p class="mb-4 opacity-70">Join 10,000+ seniors receiving weekly tips.</p>
+                <form class="flex">
+                    <input type="email" placeholder="Email Address" class="bg-white/10 p-3 rounded-l-lg w-full outline-none">
+                    <button class="bg-[#d4af37] text-[#0f2942] px-4 rounded-r-lg font-bold">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-white/10 text-center opacity-50 text-sm">
+            &copy; 2025 GoldenAge Compass. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | GoldenAge Compass</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #1a4d7a; --gold: #d4af37; }
+        body { font-family: 'Lato', sans-serif; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header/Nav -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-[#1a4d7a] rounded-full flex items-center justify-center text-white font-bold">G</div>
+                <span class="text-2xl font-bold text-[#1a4d7a]">GoldenAge <span class="text-[#d4af37]">Compass</span></span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-semibold">
+                <a href="index.html" class="hover:text-[#d4af37]">Home</a>
+                <a href="about.html" class="text-[#1a4d7a] font-bold">About</a>
+                <a href="contact.html" class="hover:text-[#d4af37]">Contact</a>
+                <a href="signin.html" class="bg-[#1a4d7a] text-white px-6 py-2 rounded-full hover:bg-[#0f2942] transition">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl font-bold text-[#1a4d7a] mb-8 text-center">About GoldenAge Compass</h1>
+            <div class="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-6">
+                <p class="text-xl italic text-gray-600 border-l-4 border-[#d4af37] pl-6 py-2">"Our mission is to empower seniors with the knowledge and tools they need to live vibrant, independent, and fulfilling lives."</p>
+                <p>Founded in 2024, GoldenAge Compass was born from a simple observation: the digital world often leaves seniors behind. We believe that age should never be a barrier to health, technology, or personal growth.</p>
+                <div class="grid md:grid-cols-2 gap-12 py-12">
+                    <div>
+                        <h2 class="text-2xl font-bold text-[#1a4d7a] mb-4">Our Vision</h2>
+                        <p>To be the world's most trusted resource for the 50+ community, providing clarity in a complex world of health supplements, insurance, and technology.</p>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-[#1a4d7a] mb-4">Our Values</h2>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Accessibility above all else</li>
+                            <li>Empowerment through education</li>
+                            <li>Integrity in our recommendations</li>
+                            <li>Community and connection</li>
+                        </ul>
+                    </div>
+                </div>
+                <img src="/placeholder.svg?height=400&width=800" alt="Our community" class="rounded-2xl shadow-xl">
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f2942] text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="opacity-70">&copy; 2025 GoldenAge Compass. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

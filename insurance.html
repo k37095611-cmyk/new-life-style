@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Insurance Guide for Seniors | GoldenAge Compass</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #1a4d7a; --gold: #d4af37; --teal: #2d8a8c; }
+        body { font-family: 'Lato', sans-serif; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-white shadow-md py-4">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-[#1a4d7a]">GoldenAge <span class="text-[#d4af37]">Compass</span></a>
+            <div class="space-x-6">
+                <a href="index.html" class="hover:text-[#d4af37]">Home</a>
+                <a href="signin.html" class="bg-[#1a4d7a] text-white px-4 py-2 rounded-full">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-[#1a4d7a] py-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h1 class="text-5xl font-bold mb-6">Life Insurance After 50</h1>
+            <p class="text-xl opacity-90">Secure your family's financial future with the right policy for your stage of life.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-16">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="md:col-span-2">
+                <section class="prose prose-lg max-w-none">
+                    <h2 class="text-3xl font-bold text-[#1a4d7a] mb-6">Navigating Insurance Options</h2>
+                    <p class="mb-6 text-gray-700">Choosing the right life insurance policy is critical for protecting your loved ones. Whether you're looking for term life, whole life, or final expense insurance, understanding the differences is key.</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 my-12">
+                        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#d4af37]">
+                            <h3 class="font-bold text-xl mb-2">Term Life Insurance</h3>
+                            <p class="text-gray-600">Lower premiums for a set period, ideal for covering specific debts or milestones.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow border-l-4 border-[#2d8a8c]">
+                            <h3 class="font-bold text-xl mb-2">Whole Life Insurance</h3>
+                            <p class="text-gray-600">Lifetime coverage with a cash value component that grows over time.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="text-3xl font-bold text-[#1a4d7a] mb-6">Policy Comparison</h2>
+                    <div class="overflow-x-auto">
+                        <table class="w-full bg-white rounded-xl shadow overflow-hidden">
+                            <thead class="bg-[#1a4d7a] text-white">
+                                <tr>
+                                    <th class="p-4 text-left">Policy Type</th>
+                                    <th class="p-4 text-left">Ideal For</th>
+                                    <th class="p-4 text-left">Pros</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b">
+                                    <td class="p-4 font-bold">Term Life</td>
+                                    <td class="p-4">Mortgage protection</td>
+                                    <td class="p-4">Affordable</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="p-4 font-bold">Whole Life</td>
+                                    <td class="p-4">Final expenses</td>
+                                    <td class="p-4">Lifetime coverage</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold">Guaranteed Issue</td>
+                                    <td class="p-4">Pre-existing conditions</td>
+                                    <td class="p-4">No medical exam</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <aside>
+                <div class="bg-white p-8 rounded-xl shadow-lg sticky top-24">
+                    <h3 class="text-xl font-bold mb-4">Request a Quote</h3>
+                    <p class="text-gray-600 mb-6">Speak with an advisor about your insurance needs.</p>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Full Name" class="w-full p-3 border rounded-lg">
+                        <!-- Updated button to redirect to signin.html -->
+                        <button type="button" onclick="window.location.href='signin.html'" class="w-full bg-[#1a4d7a] text-white py-3 rounded-lg font-bold hover:bg-[#0f2942] transition-colors">Get Started</button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-[#0f2942] text-white py-12 text-center">
+        <p class="opacity-70">&copy; 2025 GoldenAge Compass. All rights reserved.</p>
+    </footer>
+</body>
+</html>
